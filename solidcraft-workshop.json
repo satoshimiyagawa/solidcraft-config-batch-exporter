@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "configuration-batch-exporter",
+  "name": "Configuration Batch Exporter",
+  "kind": "plugin",
+  "version": "0.2.4",
+  "licence": "MIT",
+  "min_app_version": "0.52.0",
+  "summary": "Batch-export selected or all configurations from the open SolidCraft design to separate STEP files.",
+  "description": "README.en.md",
+  "category": "mechanical",
+  "tags": [
+    "step",
+    "export",
+    "configurations",
+    "batch-export"
+  ],
+  "permissions": [
+    "files:read",
+    "files:write",
+    "clock",
+    "commands:config",
+    "commands:document",
+    "commands:file"
+  ],
+  "files": [
+    {
+      "asset": "ConfigurationBatchExporter_0.2.4_Install.zip",
+      "role": "package"
+    }
+  ]
+}
