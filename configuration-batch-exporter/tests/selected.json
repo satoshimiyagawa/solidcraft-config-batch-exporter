@@ -1,0 +1,20 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "params": {
+    "scope": "selected",
+    "configurations": "Wider\n#2"
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "exported_configurations": 2,
+        "restored_configuration": "Narrow"
+      }
+    },
+    "files": [
+      "exports/fixture_Narrow.step",
+      "exports/fixture_Wider.step"
+    ]
+  }
+}

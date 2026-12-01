@@ -1,0 +1,12 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "params": {
+    "scope": "selected",
+    "configurations": " \n "
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "Enter at least one"
+  }
+}

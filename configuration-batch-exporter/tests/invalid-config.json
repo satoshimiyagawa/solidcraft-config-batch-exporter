@@ -1,0 +1,8 @@
+{
+  "entry": "export",
+  "design": "fixture-invalid.sc",
+  "expect": {
+    "error": "command_failed",
+    "message": "would fail to rebuild"
+  }
+}

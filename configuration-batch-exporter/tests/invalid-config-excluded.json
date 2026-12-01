@@ -1,0 +1,18 @@
+{
+  "entry": "export",
+  "design": "fixture-invalid.sc",
+  "params": {
+    "scope": "selected",
+    "configurations": "Narrow"
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "exported_configurations": 1
+      }
+    },
+    "files": [
+      "exports/fixture-invalid_Narrow.step"
+    ]
+  }
+}

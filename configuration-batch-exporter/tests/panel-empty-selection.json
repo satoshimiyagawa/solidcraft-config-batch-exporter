@@ -1,0 +1,8 @@
+{
+  "entry": "export-selected",
+  "design": "fixture.sc",
+  "expect": {
+    "error": "invalid_input",
+    "message": "Select at least one"
+  }
+}

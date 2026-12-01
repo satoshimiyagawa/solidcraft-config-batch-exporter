@@ -1,0 +1,12 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "params": {
+    "scope": "selected",
+    "configurations": "Narrow\n#2"
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "Duplicate selection"
+  }
+}

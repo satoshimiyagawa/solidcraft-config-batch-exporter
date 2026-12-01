@@ -1,0 +1,11 @@
+{
+  "entry": "export-all",
+  "design": "fixture.sc",
+  "grants": {
+    "command_groups": ["file"],
+    "folders": [{"name": "exports", "read": true, "write": false}]
+  },
+  "expect": {
+    "error": "permission_denied"
+  }
+}

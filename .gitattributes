@@ -1,0 +1,3 @@
+* text=auto
+*.sc binary
+third-party-licenses/** -text

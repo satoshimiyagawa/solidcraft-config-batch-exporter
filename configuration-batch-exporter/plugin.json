@@ -1,0 +1,195 @@
+{
+  "id": "configuration-batch-exporter",
+  "name": "Configuration Batch Exporter",
+  "version": "0.2.4",
+  "min_host_version": "0.52.0",
+  "description": "Export configurations of the open design to separate STEP files.",
+  "capabilities": [
+    "commands@0.2",
+    "ui@0.1"
+  ],
+  "runtime": {
+    "module": "configuration-batch-exporter.wasm",
+    "commands": [
+      "config.table",
+      "config.activate",
+      "document.inspect",
+      "file.export",
+      "document.revision"
+    ],
+    "permissions": {
+      "command_groups": [
+        "file"
+      ],
+      "files": [
+        {
+          "name": "exports",
+          "read": true,
+          "write": true
+        }
+      ],
+      "clock": true
+    },
+    "entries": [
+      {
+        "name": "export",
+        "effect": "edit",
+        "job": true,
+        "input_schema": {
+          "type": "object",
+          "x-solidcraft-field-order": "declared",
+          "additionalProperties": false,
+          "properties": {
+            "scope": {
+              "title": "Configuration scope",
+              "type": "string",
+              "oneOf": [
+                {
+                  "const": "all",
+                  "title": "All configurations"
+                },
+                {
+                  "const": "selected",
+                  "title": "Selected configurations"
+                }
+              ],
+              "default": "all"
+            },
+            "configurations": {
+              "title": "Configuration names or #IDs (use |)",
+              "description": "Separate exact names or #IDs with | or a newline. Example: Default | #3",
+              "type": "string",
+              "x-solidcraft-visible-when": {
+                "field": "scope",
+                "eq": "selected"
+              },
+              "default": ""
+            }
+          }
+        },
+        "model_group": false
+      },
+      {
+        "input_schema": {
+          "properties": {},
+          "type": "object"
+        },
+        "name": "open-configurations",
+        "effect": "edit",
+        "model_group": true
+      },
+      {
+        "input_schema": {
+          "properties": {},
+          "type": "object"
+        },
+        "name": "refresh-configurations",
+        "effect": "edit",
+        "model_group": false
+      },
+      {
+        "job": true,
+        "name": "export-selected",
+        "input_schema": {
+          "properties": {
+            "row": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          },
+          "type": "object"
+        },
+        "effect": "edit",
+        "model_group": false
+      },
+      {
+        "job": true,
+        "name": "export-all",
+        "input_schema": {
+          "properties": {},
+          "type": "object"
+        },
+        "effect": "edit",
+        "model_group": false
+      }
+    ],
+    "ui": {
+      "panels": [
+        {
+          "layout": {
+            "nodes": [
+              {
+                "widget": {
+                  "group": [
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              },
+              {
+                "widget": {
+                  "toolbar": [
+                    {
+                      "entry": "refresh-configurations",
+                      "label": "Refresh",
+                      "icon": null
+                    },
+                    {
+                      "entry": "export-selected",
+                      "label": "Export selected",
+                      "icon": null
+                    },
+                    {
+                      "entry": "export-all",
+                      "label": "Export all",
+                      "icon": null
+                    }
+                  ]
+                }
+              },
+              {
+                "widget": {
+                  "table": {
+                    "on_edit": null,
+                    "on_select": null,
+                    "row_id": "id",
+                    "select": "multi",
+                    "bind": "/configurations",
+                    "columns": [
+                      {
+                        "label": "Configuration",
+                        "key": "name",
+                        "unit": null
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "widget": {
+                  "text": "Ctrl-click to select multiple configurations."
+                }
+              }
+            ],
+            "root": 0
+          },
+          "title": "Configuration Batch Exporter",
+          "zones": [
+            "right"
+          ],
+          "id": "configurations"
+        }
+      ],
+      "ui_version": 1,
+      "workspaces": []
+    },
+    "limits": {
+      "fuel": 200000000,
+      "memory_mib": 64,
+      "deadline_ms": 5000
+    }
+  }
+}

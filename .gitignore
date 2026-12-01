@@ -1,0 +1,6 @@
+/target/
+/test-output/
+/verification-*/
+/configuration-batch-exporter/*.wasm
+/configuration-batch-exporter/tests/*.sc
+/configuration-batch-exporter/tests/*.sc.bak

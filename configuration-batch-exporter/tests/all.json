@@ -1,0 +1,23 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "exported_configurations": 3,
+        "restored_configuration": "Narrow"
+      }
+    },
+    "files": [
+      "exports/fixture_Narrow.step",
+      "exports/fixture_Wide.step",
+      "exports/fixture_Wider.step"
+    ],
+    "model": {
+      "body_count": 1,
+      "total": {
+        "volume_mm3": 480
+      }
+    }
+  }
+}

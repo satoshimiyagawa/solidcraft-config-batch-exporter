@@ -1,0 +1,24 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "grants": {
+    "command_groups": [
+      "file"
+    ],
+    "folders": [
+      {
+        "name": "exports",
+        "read": true,
+        "write": true,
+        "from": "existing"
+      }
+    ]
+  },
+  "expect": {
+    "files": [
+      "exports/fixture_Narrow.step",
+      "exports/fixture_Wide(2).step",
+      "exports/fixture_Wider.step"
+    ]
+  }
+}

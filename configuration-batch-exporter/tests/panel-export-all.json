@@ -1,0 +1,16 @@
+{
+  "entry": "export-all",
+  "design": "fixture.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "exported_configurations": 3
+      }
+    },
+    "files": [
+      "exports/fixture_Narrow.step",
+      "exports/fixture_Wide.step",
+      "exports/fixture_Wider.step"
+    ]
+  }
+}

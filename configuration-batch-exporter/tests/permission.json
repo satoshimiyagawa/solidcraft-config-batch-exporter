@@ -1,0 +1,8 @@
+{
+  "entry": "export",
+  "design": "fixture.sc",
+  "grants": {},
+  "expect": {
+    "error": "permission_denied"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "entry": "refresh-configurations",
+  "design": "fixture.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "configurations": 3
+      }
+    }
+  }
+}

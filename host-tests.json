@@ -1,0 +1,110 @@
+{
+  "version": "0.2.4",
+  "passed": 17,
+  "failed": 0,
+  "skipped": 0,
+  "cases": [
+    {
+      "name": "all",
+      "entry": "export",
+      "status": "passed",
+      "ms": 129
+    },
+    {
+      "name": "duplicates",
+      "entry": "export",
+      "status": "passed",
+      "ms": 80
+    },
+    {
+      "name": "empty",
+      "entry": "export",
+      "status": "passed",
+      "ms": 76
+    },
+    {
+      "name": "existing",
+      "entry": "export",
+      "status": "passed",
+      "ms": 121
+    },
+    {
+      "name": "invalid-config-excluded",
+      "entry": "export",
+      "status": "passed",
+      "ms": 83
+    },
+    {
+      "name": "invalid-config",
+      "entry": "export",
+      "status": "passed",
+      "ms": 74
+    },
+    {
+      "name": "mismatched-active-row",
+      "entry": "export-all",
+      "status": "passed",
+      "ms": 76
+    },
+    {
+      "name": "no-configurations",
+      "entry": "export-all",
+      "status": "passed",
+      "ms": 70
+    },
+    {
+      "name": "open-panel",
+      "entry": "open-configurations",
+      "status": "passed",
+      "ms": 72
+    },
+    {
+      "name": "panel-empty-selection",
+      "entry": "export-selected",
+      "status": "passed",
+      "ms": 72
+    },
+    {
+      "name": "panel-export-all",
+      "entry": "export-all",
+      "status": "passed",
+      "ms": 104
+    },
+    {
+      "name": "panel-stale-selection",
+      "entry": "export-selected",
+      "status": "passed",
+      "ms": 74
+    },
+    {
+      "name": "permission",
+      "entry": "export",
+      "status": "passed",
+      "ms": 66
+    },
+    {
+      "name": "read-only-export-folder",
+      "entry": "export-all",
+      "status": "passed",
+      "ms": 80
+    },
+    {
+      "name": "refresh-panel",
+      "entry": "refresh-configurations",
+      "status": "passed",
+      "ms": 72
+    },
+    {
+      "name": "selected",
+      "entry": "export",
+      "status": "passed",
+      "ms": 92
+    },
+    {
+      "name": "unknown",
+      "entry": "export",
+      "status": "passed",
+      "ms": 71
+    }
+  ]
+}

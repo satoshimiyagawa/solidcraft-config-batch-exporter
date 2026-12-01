@@ -1,0 +1,11 @@
+{
+  "entry": "export-selected",
+  "design": "fixture.sc",
+  "params": {
+    "row": "stale:9:2"
+  },
+  "expect": {
+    "error": "invalid_input",
+    "message": "active design changed"
+  }
+}

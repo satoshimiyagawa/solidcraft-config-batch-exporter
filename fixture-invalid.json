@@ -1,0 +1,57 @@
+[
+  {
+    "command": "parameters.add",
+    "params": {
+      "name": "box_width",
+      "expression": "10 mm",
+      "unit": "mm"
+    }
+  },
+  {
+    "command": "solid.box",
+    "params": {
+      "length": "box_width",
+      "width": "8 mm",
+      "height": "6 mm"
+    }
+  },
+  {
+    "command": "config.column",
+    "params": {
+      "param": "box_width"
+    }
+  },
+  {
+    "command": "config.row",
+    "params": {
+      "name": "Narrow",
+      "values": {
+        "param:box_width": "10 mm"
+      }
+    }
+  },
+  {
+    "command": "config.row",
+    "params": {
+      "name": "Wide",
+      "values": {
+        "param:box_width": "0 mm"
+      }
+    }
+  },
+  {
+    "command": "config.row",
+    "params": {
+      "name": "Wider",
+      "values": {
+        "param:box_width": "30 mm"
+      }
+    }
+  },
+  {
+    "command": "config.activate",
+    "params": {
+      "row": "Narrow"
+    }
+  }
+]

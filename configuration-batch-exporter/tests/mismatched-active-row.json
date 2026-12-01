@@ -1,0 +1,8 @@
+{
+  "entry": "export-all",
+  "design": "fixture-mismatch.sc",
+  "expect": {
+    "error": "invalid_input",
+    "message": "The design differs from its active configuration"
+  }
+}

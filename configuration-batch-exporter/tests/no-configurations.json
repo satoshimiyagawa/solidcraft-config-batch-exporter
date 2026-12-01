@@ -1,0 +1,7 @@
+{
+  "entry": "export-all",
+  "expect": {
+    "error": "invalid_input",
+    "message": "This design has no configurations"
+  }
+}

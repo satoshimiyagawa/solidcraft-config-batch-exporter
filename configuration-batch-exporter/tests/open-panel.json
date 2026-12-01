@@ -1,0 +1,11 @@
+{
+  "entry": "open-configurations",
+  "design": "fixture.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "configurations": 3
+      }
+    }
+  }
+}
