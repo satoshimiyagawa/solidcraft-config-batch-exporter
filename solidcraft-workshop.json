@@ -27,6 +27,10 @@
     {
       "asset": "ConfigurationBatchExporter_0.2.4_Install.zip",
       "role": "package"
+    },
+    {
+      "path": "docs/images/workshop-cover.png",
+      "role": "image"
     }
   ]
 }
